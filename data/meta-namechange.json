@@ -1,21 +1,23 @@
 {
   "project": "namechange",
-  "updatedAt": "2026-12-02T20:39:16+09:00",
+  "updatedAt": "2026-12-03T20:39:16+09:00",
   "source": "Google Apps Script",
   "tools": {
     "default": {
       "label": "상호변경 이력 조회기",
       "file": "data/namechange.json",
-      "ok": false,
-      "error": "Exception: Address unavailable: https://api.github.com/repos/dooly870505-commits/stockchild-data/contents/data/namechange.json?ref=main",
-      "updatedAt": "2026-12-02T20:40:10+09:00"
+      "count": null,
+      "bytes": 147662,
+      "updatedAt": "2026-12-03T20:39:23+09:00",
+      "changed": true,
+      "ok": true
     },
     "majorholder": {
       "label": "최대주주 변경 추적기",
       "file": "data/majorholder.json",
       "count": null,
-      "bytes": 1396786,
-      "updatedAt": "2026-12-02T20:40:39+09:00",
+      "bytes": 1397580,
+      "updatedAt": "2026-12-03T20:39:34+09:00",
       "changed": true,
       "ok": true
     },
@@ -23,8 +25,8 @@
       "label": "최대주주 양수도 계약 진행 현황",
       "file": "data/transfer.json",
       "count": null,
-      "bytes": 238151,
-      "updatedAt": "2026-12-02T20:40:53+09:00",
+      "bytes": 238162,
+      "updatedAt": "2026-12-03T20:39:40+09:00",
       "changed": true,
       "ok": true
     },
@@ -33,7 +35,7 @@
       "file": "data/capcut.json",
       "count": null,
       "bytes": 148902,
-      "updatedAt": "2026-12-02T20:40:58+09:00",
+      "updatedAt": "2026-12-03T20:39:44+09:00",
       "changed": true,
       "ok": true
     },
@@ -42,7 +44,7 @@
       "file": "data/halfyear.json",
       "count": null,
       "bytes": 274900,
-      "updatedAt": "2026-12-02T20:41:01+09:00",
+      "updatedAt": "2026-12-03T20:39:48+09:00",
       "changed": true,
       "ok": true
     },
@@ -50,15 +52,15 @@
       "label": "유상증자 전후 주가 추적기 (목록)",
       "file": "data/rightsoffering-list.json",
       "count": null,
-      "bytes": 205030,
-      "updatedAt": "2026-12-02T20:41:05+09:00",
+      "bytes": 205230,
+      "updatedAt": "2026-12-03T20:39:51+09:00",
       "changed": true,
       "ok": true
     }
   },
   "summary": {
     "total": 6,
-    "ok": 5,
-    "failed": 1
+    "ok": 6,
+    "failed": 0
   }
 }
