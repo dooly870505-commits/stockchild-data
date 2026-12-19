@@ -1,6 +1,6 @@
 {
   "project": "namechange",
-  "updatedAt": "2026-12-18T20:39:16+09:00",
+  "updatedAt": "2026-12-19T20:39:17+09:00",
   "source": "Google Apps Script",
   "tools": {
     "default": {
@@ -8,7 +8,7 @@
       "file": "data/namechange.json",
       "count": null,
       "bytes": 147863,
-      "updatedAt": "2026-12-18T20:39:19+09:00",
+      "updatedAt": "2026-12-19T20:39:24+09:00",
       "changed": true,
       "ok": true
     },
@@ -16,8 +16,8 @@
       "label": "최대주주 변경 추적기",
       "file": "data/majorholder.json",
       "count": null,
-      "bytes": 1406321,
-      "updatedAt": "2026-12-18T20:39:24+09:00",
+      "bytes": 1406613,
+      "updatedAt": "2026-12-19T20:39:45+09:00",
       "changed": true,
       "ok": true
     },
@@ -25,8 +25,8 @@
       "label": "최대주주 양수도 계약 진행 현황",
       "file": "data/transfer.json",
       "count": null,
-      "bytes": 238761,
-      "updatedAt": "2026-12-18T20:39:28+09:00",
+      "bytes": 238807,
+      "updatedAt": "2026-12-19T20:40:06+09:00",
       "changed": true,
       "ok": true
     },
@@ -35,7 +35,7 @@
       "file": "data/capcut.json",
       "count": null,
       "bytes": 149512,
-      "updatedAt": "2026-12-18T20:39:30+09:00",
+      "updatedAt": "2026-12-19T20:40:12+09:00",
       "changed": true,
       "ok": true
     },
@@ -44,7 +44,7 @@
       "file": "data/halfyear.json",
       "count": null,
       "bytes": 274900,
-      "updatedAt": "2026-12-18T20:39:34+09:00",
+      "updatedAt": "2026-12-19T20:40:16+09:00",
       "changed": true,
       "ok": true
     },
@@ -53,7 +53,7 @@
       "file": "data/rightsoffering-list.json",
       "count": null,
       "bytes": 210001,
-      "updatedAt": "2026-12-18T20:39:36+09:00",
+      "updatedAt": "2026-12-19T20:40:24+09:00",
       "changed": true,
       "ok": true
     }
