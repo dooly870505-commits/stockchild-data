@@ -260,6 +260,44 @@ html,body{margin:0;background:#fff;color:#16181D;font-family:"Pretendard Variabl
 .app-foot{margin-top:18px;font-size:11.5px;color:#9AA0A8;line-height:1.6}
 .app-foot a{color:#6B7280}
 </style>
+<style>
+/* 텐베거 아카이브 디자인 v2 (2026-12-25): 빠져 있던 전용 CSS 복구 */
+.tb10-wrap{--ink:#16181D;--sub:#6B7280;--muted:#9AA0A8;--line:#E6E8EB;--soft:#F4F5F7;--brand:#FF5A1F;--up:#E5383B;--down:#2F6FEB;--ok:#1FA463;--nct-sub:#6B7280;color:var(--ink);line-height:1.55;font-variant-numeric:tabular-nums;word-break:keep-all}
+.tb10-wrap *{box-sizing:border-box}
+.tb10-title{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:4px 0}
+.tb10-desc{font-size:14px;color:var(--sub);margin-bottom:14px}
+.tb10-search{position:relative;margin-bottom:12px}
+.tb10-search input{display:block;width:100%;font:inherit;font-size:16px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);outline:none}
+.tb10-search input:focus{border-color:var(--down);background:#fff}
+.tb10-sug{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(22,24,29,.12)}
+.tb10-sug div{padding:12px 16px;font-size:15px;cursor:pointer;border-bottom:1px solid var(--line)}
+.tb10-sug div:last-child{border-bottom:0}
+.tb10-detail{display:none;border:1.5px solid var(--ink);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.tb10-dname{font-size:18px;font-weight:800;margin-bottom:4px}
+.tb10-drow{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.tb10-drow:last-child{border-bottom:0}
+.tb10-drow span{color:var(--sub)}
+.tb10-drow b{text-align:right}
+.tb10-tabs{display:flex;gap:6px;margin-bottom:12px}
+.tb10-tab{flex:1;min-width:0;padding:11px 4px;font-size:13px;font-weight:600;text-align:center;cursor:pointer;background:var(--soft);border-radius:10px;color:var(--sub)}
+.tb10-tab.on{background:var(--ink);color:#fff;font-weight:700}
+.tb10-card{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:8px;cursor:pointer}
+.tb10-card:active{background:var(--soft)}
+.tb10-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.tb10-rank{display:inline-block;min-width:22px;margin-right:4px;font-size:14px;font-weight:700;color:var(--muted)}
+.tb10-name{font-size:16px;font-weight:700}
+.tb10-mult{font-size:19px;font-weight:800;color:var(--up);white-space:nowrap}
+.tb10-sub{font-size:13px;color:var(--sub);margin-top:5px}
+.tb10-gb{font-size:13px;font-weight:600;margin-top:3px}
+.tb10-gb.hard{color:var(--down)}.tb10-gb.mid{color:#5B8DEF}.tb10-gb.soft{color:var(--sub)}
+.tb10-badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:6px;margin-left:6px;vertical-align:1px}
+.tb10-badge.dead{background:#FDECEC;color:#B4232A}
+.tb10-badge.live{background:var(--soft);color:var(--sub)}
+.tb10-more{display:block;width:100%;font:inherit;font-size:15px;font-weight:700;padding:13px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--ink);cursor:pointer}
+.tb10-note{font-size:13px;color:var(--sub);background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px}
+.tb10-foot{font-size:12px;color:var(--muted);margin-top:10px}
+.tb10-load{text-align:center;padding:32px 12px;color:var(--sub);font-size:14px}
+</style>
 </head>
 <body><div class="app-wrap"><div class="entry-content">
 <div class="tb10-wrap" id="tb10">
@@ -286,7 +324,7 @@ html,body{margin:0;background:#fff;color:#16181D;font-family:"Pretendard Variabl
 
 <div class="app-foot">투자 참고용이며 매수·매도 추천이 아닙니다. 원문: <a href="https://stockchild.com/10%eb%b0%b0-%ec%98%a4%eb%a5%b8-%ec%a3%bc%ec%8b%9d-%ed%85%90%eb%b2%a0%ea%b1%b0-%ec%97%b4%ec%a0%84/" target="_blank" rel="noopener">stockchild.com</a></div>
 </div></div>
-<script src="https://dooly870505-commits.github.io/stockchild-data/js/tenbagger-widget.js"></script>
+<script src="https://dooly870505-commits.github.io/stockchild-data/js/tenbagger-widget.js?v=1.2"></script>
 <script>
 (function () {
   var bodyEl = document.getElementById('adrmBody');

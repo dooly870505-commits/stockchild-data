@@ -260,6 +260,63 @@ html,body{margin:0;background:#fff;color:#16181D;font-family:"Pretendard Variabl
 .app-foot{margin-top:18px;font-size:11.5px;color:#9AA0A8;line-height:1.6}
 .app-foot a{color:#6B7280}
 </style>
+<style>
+/* 기재정정 랭킹 디자인 v2 (2026-12-25): 빠져 있던 전용 CSS 복구 */
+.crw-wrap{--ink:#16181D;--sub:#6B7280;--muted:#9AA0A8;--line:#E6E8EB;--soft:#F4F5F7;--brand:#FF5A1F;--up:#E5383B;--down:#2F6FEB;--ok:#1FA463;--nct-sub:#6B7280;color:var(--ink);line-height:1.55;font-variant-numeric:tabular-nums;word-break:keep-all}
+.crw-wrap *{box-sizing:border-box}
+.crw-wrap button{font-family:inherit}
+.crw-title{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:4px 0}
+.crw-desc{font-size:14px;color:var(--sub);margin-bottom:14px}
+.crw-searchbox{position:relative;margin-bottom:12px}
+.crw-input{display:block;width:100%;font:inherit;font-size:16px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);outline:none}
+.crw-input:focus{border-color:var(--down);background:#fff}
+.crw-suggest{display:none;position:absolute;top:100%;left:0;right:0;z-index:30;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(22,24,29,.12)}
+.crw-suggest.crw-on{display:block}
+.crw-sitem{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;font-size:15px;cursor:pointer;border-bottom:1px solid var(--line)}
+.crw-sitem:last-child{border-bottom:0}
+.crw-scode{font-size:13px;color:var(--sub);white-space:nowrap}
+.crw-detail{display:none;border:1.5px solid var(--ink);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.crw-detail.crw-on{display:block}
+.crw-dhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.crw-dname{font-size:18px;font-weight:800}
+.crw-dclose{flex-shrink:0;border:0;background:var(--soft);color:var(--sub);border-radius:8px;font-size:13px;padding:7px 11px;cursor:pointer}
+.crw-dstats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.crw-dstat{font-size:13px;color:var(--sub);background:var(--soft);border-radius:8px;padding:5px 9px}
+.crw-dstat b{margin-left:5px;color:var(--ink)}
+.crw-dstat.crw-hot b{color:var(--brand)}
+.crw-dlist{max-height:300px;overflow-y:auto;border-top:1px solid var(--line)}
+.crw-ditem{display:flex;gap:10px;font-size:13px;padding:8px 0;border-bottom:1px solid var(--line)}
+.crw-ditem:last-child{border-bottom:0}
+.crw-ddate{flex-shrink:0;color:var(--muted)}
+.crw-dtitle{min-width:0;overflow-wrap:anywhere}
+.crw-tabs{display:flex;gap:6px;margin-bottom:12px}
+.crw-tab{flex:1;border:0;background:var(--soft);color:var(--sub);border-radius:10px;font-size:14px;font-weight:600;padding:11px 4px;cursor:pointer}
+.crw-tab.crw-on{background:var(--ink);color:#fff;font-weight:700}
+.crw-list{display:flex;flex-direction:column;gap:8px}
+.crw-card{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer}
+.crw-card:active,.crw-rcard:active{background:var(--soft)}
+.crw-rank{width:32px;flex-shrink:0;text-align:center;font-size:15px;font-weight:700;color:var(--muted)}
+.crw-rank.crw-medal{font-size:20px}
+.crw-cmain{flex:1;min-width:0}
+.crw-cname{font-size:16px;font-weight:700}
+.crw-cmeta{display:flex;flex-wrap:wrap;align-items:center;gap:3px 6px;margin-top:2px;font-size:12px;color:var(--sub)}
+.crw-chip{background:var(--soft);border-radius:6px;padding:1px 6px}
+.crw-ccount{flex-shrink:0;text-align:right}
+.crw-cnum{font-size:20px;font-weight:800;line-height:1.2;color:var(--brand)}
+.crw-cunit{font-size:12px;color:var(--sub)}
+.crw-rcard{border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer}
+.crw-rtop{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:3px}
+.crw-rname{font-size:15px;font-weight:700}
+.crw-rtype{font-size:12px;font-weight:600;padding:1px 7px;border-radius:6px;background:#FFEFE8;color:#C23A08}
+.crw-rtype.crw-attach{background:var(--soft);color:var(--sub)}
+.crw-rdate{margin-left:auto;font-size:12px;color:var(--muted)}
+.crw-rtitle{font-size:13px;color:var(--sub);overflow-wrap:anywhere}
+.crw-more{display:none;width:100%;margin-top:8px;font-size:15px;font-weight:700;padding:13px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--ink);cursor:pointer}
+.crw-more.crw-on{display:block}
+.crw-notice{font-size:13px;color:var(--sub);background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:14px}
+.crw-footer{font-size:12px;color:var(--muted);margin-top:10px}
+.crw-status{text-align:center;padding:32px 12px;color:var(--sub);font-size:14px}
+</style>
 </head>
 <body><div class="app-wrap"><div class="entry-content">
 <div class="crw-wrap" id="crwWrap">

@@ -1,6 +1,7 @@
-/* 텐베거 아카이브 위젯 v1.1 : stockchild.com */
+/* 텐베거 아카이브 위젯 v1.2 (2026-12-25 : 데이터가 비면 마지막 정상본 표시) : stockchild.com */
 (function(){
   var URL='https://dooly870505-commits.github.io/stockchild-data/data/tenbagger.json';
+  var BACKUP='https://dooly870505-commits.github.io/stockchild-data/data/tenbagger-backup.json';
   var state={data:null,tab:'in5y',shown:{in5y:30,vsPast:30,allTime:30},merged:{}};
   var $=function(id){return document.getElementById(id)};
 
@@ -125,15 +126,25 @@
     }
   }
 
-  function init(){
-    if(!$('tb10list'))return;
-    fetch(URL).then(function(r){
+  // 세 탭이 모두 비어 있으면 실패로 보고 백업 파일을 읽는다
+  function load(u){
+    return fetch(u).then(function(r){
       if(!r.ok)throw new Error('HTTP '+r.status);
       return r.json();
     }).then(function(raw){
-      state.data=clean(raw);
+      var d=clean(raw);
+      if(!d.tabs.in5y.length&&!d.tabs.vsPast.length&&!d.tabs.allTime.length)throw new Error('empty');
+      return d;
+    });
+  }
+
+  function init(){
+    if(!$('tb10list'))return;
+    var backup=false;
+    load(URL).catch(function(){backup=true;return load(BACKUP)}).then(function(d){
+      state.data=d;
       buildIndex();
-      if(state.data.updated)$('tb10foot').textContent='출처: 네이버금융 시세(수정주가) · DART · 기준 '+state.data.updated;
+      if(state.data.updated)$('tb10foot').textContent='출처: 네이버금융 시세(수정주가) · DART · 기준 '+state.data.updated+(backup?' (자동 갱신 점검 중)':'');
       bindSearch();bindTabs();renderList();
     }).catch(function(){
       $('tb10list').innerHTML='<div class="tb10-load">데이터를 불러오지 못했습니다.<br><br><button class="tb10-more" onclick="location.reload()">새로고침</button></div>';
